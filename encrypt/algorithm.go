@@ -1,5 +1,8 @@
 package encrypt
 
+/*
+Testing
+*/
 func Nimbu(str string) string {
 	encryptedString := ""
 
